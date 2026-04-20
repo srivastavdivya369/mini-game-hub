@@ -12,11 +12,11 @@ function buildDeck() {
 
 export default function MemoryGame({ navigate, storage }) {
   const [cards, setCards] = useState(() => buildDeck());
-  const [flippedIndices, setFlippedIndices] = useState([]);
   const [moves, setMoves] = useState(0);
   const [locked, setLocked] = useState(false);
   const [won, setWon] = useState(false);
   const [confettiDots, setConfettiDots] = useState([]);
+  const [, setFlippedIndices] = useState([]);
 
   const mem = storage.getGame("memoryGame");
 
